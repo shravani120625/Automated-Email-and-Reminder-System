@@ -55,6 +55,10 @@ Email-Automation-Reminder-System/
 
 ## 📸 5. Project Showcases
 
+### **🎥 Video Walkthrough**
+[![Watch the Demo](https://img.shields.io/badge/▶️-Watch_Project_Demo-blue?style=for-the-badge&logo=youtube&logoColor=white)](outputs/Demo.mp4)
+*A complete walkthrough of the Email Automation System in action.*
+
 ### **Dashboard & Analytics**
 ![Dashboard Overview](outputs/2.%20Overview%20Dashboard.png)
 *Live analytics tracking "Sent", "Failed", and "Scheduled" message status.*
