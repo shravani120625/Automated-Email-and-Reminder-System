@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+aiosmtplib
+python-dotenv
+python-dateutil
+jinja2
+markdown
+pytz
